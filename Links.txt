@@ -1,0 +1,5 @@
+How to download and configure RabbitMQ
+https://www.youtube.com/results?search_query=how+to+install+rabbitmq+on+windows+11
+
+RabbbitMQ toturial
+https://www.youtube.com/watch?v=foIcJJiks6I
